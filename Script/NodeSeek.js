@@ -1,21 +1,39 @@
 /******************************
 脚本名称: NodeSeek
-平台: Surge/Shadowrocket
+平台: Surge / Shadowrocket / Quantumult X
 功能: Cookie 捕获 + 每日签到领鸡腿 + 统计分析
-版本: 1.1.1
+版本: 1.1.2
 脚本作者: iab0x00
 使用说明:
+[Surge / Shadowrocket]
 1. 打开「Cookie捕获」后访问个人页获取 Cookie
 2. 成功后关闭「Cookie捕获」
 3. 定时由模块参数 签到小时 / 签到分钟 控制
 4. 签到奖励 false=随机（默认）/ true=固定 鸡腿
 5. 总数显示 false=隐藏（默认）/ true=显示 鸡腿总数
+
+[Quantumult X]
+1. 开启下方重写并访问个人页获取 Cookie，成功后关闭重写
+2. 奖励模式与总数显示通过下方 DEFAULT_FIXED_REWARD / DEFAULT_SHOW_TOTAL 调整
+
+[rewrite_local]
+^https:\/\/www\.nodeseek\.com\/api\/account\/getInfo\/\d+\?readme=1$ url script-request-header https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Script/NodeSeek.js
+
+[task_local]
+1 0 * * * https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Script/NodeSeek.js, tag=NodeSeek签到, enabled=true
+
+[mitm]
+hostname = www.nodeseek.com
 *******************************/
 
-const SCRIPT_NAME = "NodeSeek🎉";
+const SCRIPT_NAME = "NodeSeek";
 const STORE_KEY = "nodeseek_headers";
 const STATS_KEY = "nodeseek_stats";
 const ATTEND_BASE = "https://www.nodeseek.com/api/attendance";
+
+// Quantumult X 默认配置（Surge/Shadowrocket 由模块参数覆盖）
+const DEFAULT_FIXED_REWARD = false;
+const DEFAULT_SHOW_TOTAL = false;
 
 const DEFAULT_HEADERS = {
   Priority: "u=3, i",
@@ -37,9 +55,31 @@ function log(msg) {
   console.log("[" + SCRIPT_NAME + "] " + msg);
 }
 
+function readStore(key) {
+  if (typeof $prefs !== "undefined" && $prefs.valueForKey) {
+    return $prefs.valueForKey(key);
+  }
+  if (typeof $persistentStore !== "undefined" && $persistentStore.read) {
+    return $persistentStore.read(key);
+  }
+  return "";
+}
+
+function writeStore(val, key) {
+  if (typeof $prefs !== "undefined" && $prefs.setValueForKey) {
+    return $prefs.setValueForKey(val, key);
+  }
+  if (typeof $persistentStore !== "undefined" && $persistentStore.write) {
+    return $persistentStore.write(val, key);
+  }
+  return false;
+}
+
 function notify(subtitle, body) {
   log(subtitle + ": " + body);
-  if (typeof $notification !== "undefined" && $notification.post) {
+  if (typeof $notify === "function") {
+    $notify(SCRIPT_NAME, subtitle, body);
+  } else if (typeof $notification !== "undefined" && $notification.post) {
     $notification.post(SCRIPT_NAME, subtitle, body);
   }
 }
@@ -91,6 +131,11 @@ function attendUrl(fixed) {
 }
 
 function httpPost(url, headers, body) {
+  if (typeof $task !== "undefined" && $task.fetch) {
+    return $task.fetch({ url: url, method: "POST", headers: headers, body: body }).then(function (res) {
+      return { status: res.statusCode, data: res.body || "" };
+    });
+  }
   return new Promise(function (resolve, reject) {
     $httpClient.post(
       { url: url, headers: headers, body: body, timeout: 10 },
@@ -106,10 +151,12 @@ function httpPost(url, headers, body) {
 }
 
 function doCapture() {
-  const args = parseArgs($argument);
-  if (!envTrue(args.ENABLE_CAPTURE)) {
-    $done({});
-    return;
+  if (typeof $argument !== "undefined") {
+    const args = parseArgs($argument);
+    if (!envTrue(args.ENABLE_CAPTURE)) {
+      $done({});
+      return;
+    }
   }
 
   const saved = pickHeaders($request && $request.headers);
@@ -118,20 +165,24 @@ function doCapture() {
     return;
   }
 
-  $persistentStore.write(JSON.stringify(saved), STORE_KEY);
-  log("请求头已保存，共 " + Object.keys(saved).length + " 个字段");
-  notify("Cookie 获取成功", "请求头已保存，请关闭模块「Cookie」开关");
+  const ok = writeStore(JSON.stringify(saved), STORE_KEY);
+  if (ok) {
+    log("请求头已保存，共 " + Object.keys(saved).length + " 个字段");
+    notify("Cookie 获取成功🎉", "已保存，请关闭 Cookie 捕获开关或重写");
+  } else {
+    notify("Cookie 保存失败", "写入持久化存储失败，请检查配置");
+  }
   $done({});
 }
 
 async function doCheckIn() {
-  const args = parseArgs($argument);
-  const fixed = envTrue(args.FIXED_REWARD);
-  const showTotal = envTrue(args.SHOW_TOTAL);
+  const args = typeof $argument !== "undefined" ? parseArgs($argument) : {};
+  const fixed = args.FIXED_REWARD !== undefined ? envTrue(args.FIXED_REWARD) : DEFAULT_FIXED_REWARD;
+  const showTotal = args.SHOW_TOTAL !== undefined ? envTrue(args.SHOW_TOTAL) : DEFAULT_SHOW_TOTAL;
   const url = attendUrl(fixed);
   log("开始执行签到任务（" + (fixed ? "固定鸡腿" : "随机鸡腿") + "）");
 
-  const raw = $persistentStore.read(STORE_KEY);
+  const raw = readStore(STORE_KEY);
   if (!raw) {
     notify("缺少请求头", "请先打开 Cookie捕获 并访问个人页面");
     $done();
@@ -174,7 +225,7 @@ async function doCheckIn() {
 
       let stats = { count: 0, gained: 0, lastDate: "" };
       try {
-        const localStats = JSON.parse($persistentStore.read(STATS_KEY));
+        const localStats = JSON.parse(readStore(STATS_KEY));
         if (localStats && typeof localStats.count === "number" && typeof localStats.gained === "number") {
           stats.count = localStats.count;
           stats.gained = localStats.gained;
@@ -189,7 +240,7 @@ async function doCheckIn() {
         stats.count += 1;
         stats.gained += currentGain;
         stats.lastDate = today;
-        $persistentStore.write(JSON.stringify(stats), STATS_KEY);
+        writeStore(JSON.stringify(stats), STATS_KEY);
       }
 
       let statsText = "";
@@ -205,13 +256,13 @@ async function doCheckIn() {
 
       const bodyText = statsText ? `${rewardText}\n${statsText}` : rewardText;
 
-      notify("签到成功（" + modeTag + "）", bodyText);
+      notify("签到成功（" + modeTag + "）🎉", bodyText);
     } else {
       notify("请求异常 HTTP " + status, message || "无返回信息");
     }
   } catch (error) {
     notify("网络错误", "请检查网络连接");
-    log(error && error.message ? error.message : String(error));
+    log(error && (error.message || error.error) ? (error.message || error.error) : String(error));
   }
   $done();
 }
