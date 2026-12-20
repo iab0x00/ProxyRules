@@ -56,6 +56,9 @@ ProxyRules/
 | YouTube | YouTube | [Rule/YouTube.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/YouTube.txt) |
 | cn_domain | 国内域名直连 | [Rule/cn_domain.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/cn_domain.txt) |
 | cn_ip | 国内 IP 直连 | [Rule/cn_ip.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/cn_ip.txt) |
+| cn_ip_nr | 国内 IP 直连（no-resolve 版） | [Rule/cn_ip_nr.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/cn_ip_nr.txt) |
+| tld-not-cn | 非中国顶级域名后缀表（非标准规则格式） | [Rule/tld-not-cn.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/tld-not-cn.txt) |
+| Google+ | Google IP（GEOIP，需 Loyalsoldier geoip 库） | [Rule/Google+.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Google%2B.txt) |
 
 ## sing-box 规则
 
@@ -89,6 +92,7 @@ ProxyRules/
 | YouTube | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/YouTube.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/YouTube.srs) |
 | cn_domain | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_domain.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_domain.srs) |
 | cn_ip | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_ip.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_ip.srs) |
+| tld-not-cn | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/tld-not-cn.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/tld-not-cn.srs) |
 
 ## 重写模块
 
@@ -100,6 +104,24 @@ ProxyRules/
 | DiDiClean | 滴滴出行去广告 | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/DiDiClean.sgmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/DiDiClean.snippet) |
 | RedBook | 小红书去广告及水印 | [.srmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/RedBook.srmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/RedBook.snippet) |
 | NodeSeek | NodeSeek Cookie 捕获 + 每日签到 | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/NodeSeek.sgmodule) | [.js](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Script/NodeSeek.js) |
+| RedBook (Surge) | 小红书去广告及水印 | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/RedBook.sgmodule) | - |
+| NetInfo | 网络变化时入口/落地信息查询通知（移植自 xream） | [.srmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/NetInfo.srmodule) | - |
+| Plugin2Rocket | 插件转换（小火箭） | [.srmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/Plugin2Rocket.srmodule) | - |
+| PluginHub2Rocket | 可莉插件中心转换（小火箭） | [.srmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/PluginHub2Rocket.srmodule) | - |
+| PluginHub2QX | 可莉插件中心转换（QX，需资源解析器） | - | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/PluginHub2QX.snippet) |
+
+## 脚本与资源
+
+| 文件 | 说明 |
+| --- | --- |
+| [Script/NodeSeek.js](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Script/NodeSeek.js) | NodeSeek Cookie 捕获 + 每日签到（配合 NodeSeek 模块） |
+| [Script/rednote.js](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Script/rednote.js) | 小红书去广告/去水印（配合 RedBook 模块，转自 RuCu6） |
+| [Script/youtube.js](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Script/youtube.js) | YouTube 相关脚本 |
+| [Script/gpt-app.js](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Script/gpt-app.js) / [Script/gpt-web.js](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Script/gpt-web.js) | ChatGPT App / Web 相关脚本 |
+| [Script/netflix.js](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Script/netflix.js) | Netflix 相关脚本 |
+| [Script/ippure.js](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Script/ippure.js) | IP 纯净度查询脚本 |
+| [Resource/MTProto-DC-Config.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Resource/MTProto-DC-Config.json) | Telegram MTProto DC 配置 |
+| [Mock/reject-dict.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Mock/reject-dict.json) | Mock 空响应 |
 
 ## IP 信息查询
 
