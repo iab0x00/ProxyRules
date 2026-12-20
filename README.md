@@ -57,6 +57,7 @@ ProxyRules/
 | cn_domain | 国内域名直连 | [Rule/cn_domain.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/cn_domain.txt) |
 | cn_ip | 国内 IP 直连 | [Rule/cn_ip.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/cn_ip.txt) |
 | cn_ip_nr | 国内 IP 直连（no-resolve 版） | [Rule/cn_ip_nr.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/cn_ip_nr.txt) |
+| tld-not-cn | 非大陆顶级域名（Surge DOMAIN-SET 格式） | [Rule/tld-not-cn.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/tld-not-cn.txt) |
 
 ## sing-box 规则
 
@@ -90,6 +91,7 @@ ProxyRules/
 | YouTube | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/YouTube.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/YouTube.srs) |
 | cn_domain | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_domain.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_domain.srs) |
 | cn_ip | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_ip.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_ip.srs) |
+| tld-not-cn | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/tld-not-cn.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/tld-not-cn.srs) |
 
 ## 重写模块
 
