@@ -11,21 +11,15 @@
         "nflximg.net",
         "nflxso.net",
         "nflxvideo.net"
-      ]
-    },
-    {
+      ],
       "domain": [
         "netflix.com.edgesuite.net"
-      ]
-    },
-    {
+      ],
       "domain_keyword": [
         "netflixdnstest",
         "apiproxy-device-prod-nlb-",
         "dualstack.apiproxy-"
-      ]
-    },
-    {
+      ],
       "ip_cidr": [
         "8.41.4.0/24",
         "23.246.0.0/18",

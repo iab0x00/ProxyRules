@@ -13,9 +13,7 @@
         "youtube-nocookie.com",
         "yt.be",
         "ytimg.com"
-      ]
-    },
-    {
+      ],
       "domain": [
         "youtubei.googleapis.com",
         "yt3.ggpht.com"

@@ -43,9 +43,7 @@
         "perplexity.com",
         "pplx.ai",
         "zed.dev"
-      ]
-    },
-    {
+      ],
       "domain": [
         "api.statsig.com",
         "api-iam.intercom.io",
@@ -77,9 +75,7 @@
         "graph.facebook.com",
         "imagine.meta.com",
         "pplx-res.cloudinary.com"
-      ]
-    },
-    {
+      ],
       "domain_keyword": [
         "openaiapi",
         "openaicom",
@@ -88,11 +84,9 @@
         "notebooklm.google",
         "labs.google",
         "museai"
-      ]
-    },
-    {
+      ],
       "domain_regex": [
-        "^.*mask.*\\.apple\\-dns\\.net$",
+        "^.*mask.*\\.apple-dns\\.net$",
         "^.*mask.*\\.icloud\\.com$",
         "^.*siri.*\\.apple\\.com$"
       ]
