@@ -2,7 +2,19 @@ name: compile-srs
 on:
   push:
     branches: [dev]
-    paths: ["Rule/*.txt", "Sing/*.json", "Script/rule2sing.py"]
+    paths:
+      - "Rule/*.txt"
+      - "Script/rule2sing.py"
+      - ".github/workflows/compile-srs.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: compile-srs-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  SING_BOX_VERSION: "1.14.10"
+
 jobs:
   compile:
     runs-on: ubuntu-latest
@@ -14,11 +26,13 @@ jobs:
         run: python3 Script/rule2sing.py
       - name: Install sing-box
         run: |
-          curl -fsSL -o /tmp/sb.tar.gz https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-linux-amd64.tar.gz
+          curl -fsSL --retry 3 -o /tmp/sb.tar.gz \
+            "https://github.com/SagerNet/sing-box/releases/download/v${SING_BOX_VERSION}/sing-box-${SING_BOX_VERSION}-linux-amd64.tar.gz"
           tar -xzf /tmp/sb.tar.gz -C /tmp
-          sudo install -m755 /tmp/sing-box-1.14.10-linux-amd64/sing-box /usr/local/bin/sing-box
+          sudo install -m755 "/tmp/sing-box-${SING_BOX_VERSION}-linux-amd64/sing-box" /usr/local/bin/sing-box
       - name: Compile srs
         run: |
+          shopt -s nullglob
           for f in Sing/*.json; do
             sing-box rule-set compile --output "${f%.json}.srs" "$f"
           done
@@ -27,5 +41,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add Sing/
-          git diff --cached --quiet || git commit -m "ci: sync sing-box json/srs from Rule"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "ci: sync sing-box json/srs from Rule"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
