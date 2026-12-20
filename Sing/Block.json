@@ -2,15 +2,6 @@
   "version": 3,
   "rules": [
     {
-      "domain_keyword": [
-        "adservice",
-        "hoisin.coocaa.com",
-        "hoisin.coocaatv.com",
-        "stsdk.vivo.com.cn",
-        "stsdk.vivoglobal.com"
-      ]
-    },
-    {
       "domain_suffix": [
         "17gouwuba.com",
         "186078.com",
@@ -1110,6 +1101,20 @@
       ]
     },
     {
+      "domain_keyword": [
+        "adservice",
+        "hoisin.coocaa.com",
+        "hoisin.coocaatv.com",
+        "stsdk.vivo.com.cn",
+        "stsdk.vivoglobal.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.*logs\\.amap\\.com$"
+      ]
+    },
+    {
       "ip_cidr": [
         "101.227.97.240/32",
         "101.227.200.11/32",
@@ -1117,11 +1122,6 @@
         "124.192.153.42/32",
         "118.89.204.198/32",
         "2402:4e00:1200:ed00:0:9089:6dac:96b6/128"
-      ]
-    },
-    {
-      "domain_regex": [
-        "^.*logs\\.amap\\.com$"
       ]
     }
   ]

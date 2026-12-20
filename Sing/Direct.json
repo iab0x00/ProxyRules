@@ -2,6 +2,13 @@
   "version": 3,
   "rules": [
     {
+      "domain_suffix": [
+        "blog.google",
+        "googletraveladservices.com",
+        "googletraveladservices-cn.com"
+      ]
+    },
+    {
       "domain": [
         "app.adjust.com",
         "app.appsflyer.com",
@@ -21,13 +28,6 @@
         "analytics.strava.com",
         "msg.umeng.com",
         "msg.umengcloud.com"
-      ]
-    },
-    {
-      "domain_suffix": [
-        "blog.google",
-        "googletraveladservices.com",
-        "googletraveladservices-cn.com"
       ]
     },
     {

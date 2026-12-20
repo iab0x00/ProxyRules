@@ -2,11 +2,6 @@
   "version": 3,
   "rules": [
     {
-      "domain": [
-        "ip-scan.adspower.net"
-      ]
-    },
-    {
       "domain_suffix": [
         "addr.tools",
         "browserleaks.com",
@@ -32,6 +27,11 @@
         "vpnunlimited.com",
         "whoer.net",
         "whrq.net"
+      ]
+    },
+    {
+      "domain": [
+        "ip-scan.adspower.net"
       ]
     }
   ]

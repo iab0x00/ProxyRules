@@ -2,14 +2,6 @@
   "version": 3,
   "rules": [
     {
-      "domain_keyword": [
-        "gmail",
-        "google",
-        "youtube",
-        ".blogspot."
-      ]
-    },
-    {
       "domain_suffix": [
         "1e100.net",
         "2mdn.net",
@@ -35,6 +27,14 @@
         "youtu.be",
         "yt.be",
         "ytimg.com"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "gmail",
+        "google",
+        "youtube",
+        ".blogspot."
       ]
     },
     {

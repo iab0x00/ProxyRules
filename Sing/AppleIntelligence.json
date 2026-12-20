@@ -2,13 +2,6 @@
   "version": 3,
   "rules": [
     {
-      "domain_regex": [
-        "^.*mask.*\\.apple\\-dns\\.net$",
-        "^.*mask.*\\.icloud\\.com$",
-        "^.*siri.*\\.apple\\.com$"
-      ]
-    },
-    {
       "domain_suffix": [
         "smoot.apple.com"
       ]
@@ -21,6 +14,13 @@
         "cp4.cloudflare.com",
         "gspe1-ssl.ls.apple.com",
         "guzzoni.apple.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.*mask.*\\.apple\\-dns\\.net$",
+        "^.*mask.*\\.icloud\\.com$",
+        "^.*siri.*\\.apple\\.com$"
       ]
     }
   ]
