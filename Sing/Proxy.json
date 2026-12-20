@@ -1251,9 +1251,7 @@
         "how",
         "soy",
         "xn--q9jyb4c"
-      ]
-    },
-    {
+      ],
       "domain": [
         "cdn.jsdelivr.net",
         "cdn.statically.io",
@@ -1289,9 +1287,7 @@
         "nytimes.map.fastly.net",
         "search.yahoo.co.jp",
         "disk.yandex.com"
-      ]
-    },
-    {
+      ],
       "domain_keyword": [
         ".blogspot.",
         "uk-live",
@@ -1299,9 +1295,7 @@
         ".pinterest.",
         "porn",
         "ttvnw"
-      ]
-    },
-    {
+      ],
       "domain_regex": [
         "^missav\\..*$"
       ]

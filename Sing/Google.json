@@ -27,17 +27,13 @@
         "youtu.be",
         "yt.be",
         "ytimg.com"
-      ]
-    },
-    {
+      ],
       "domain_keyword": [
         "gmail",
         "google",
         "youtube",
         ".blogspot."
-      ]
-    },
-    {
+      ],
       "ip_cidr": [
         "74.125.0.0/16",
         "173.194.0.0/16"

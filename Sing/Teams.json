@@ -6,9 +6,7 @@
         "teams.cdn.live.net",
         "teams.live.com",
         "teams.microsoft.com"
-      ]
-    },
-    {
+      ],
       "domain": [
         "teams.events.data.microsoft.com",
         "statics.teams.cdn.office.net"
