@@ -138,7 +138,6 @@ DOMAIN-SUFFIX,adtarget.me
 DOMAIN-SUFFIX,adtdp.com
 DOMAIN-SUFFIX,adthor.com
 DOMAIN-SUFFIX,adtongji.xyz
-DOMAIN-SUFFIX,adtongji.xyz
 DOMAIN-SUFFIX,adtrace.org
 DOMAIN-SUFFIX,advertising.com
 DOMAIN-SUFFIX,advlion.com
@@ -539,7 +538,6 @@ DOMAIN-SUFFIX,tubemogul.com
 DOMAIN-SUFFIX,tuia.cn
 DOMAIN-SUFFIX,tuifish.com
 DOMAIN-SUFFIX,tuipenguin.com
-DOMAIN-SUFFIX,tuitiger.com
 DOMAIN-SUFFIX,tuitiger.com
 DOMAIN-SUFFIX,turn.com
 DOMAIN-SUFFIX,tutoads.tv
@@ -1124,7 +1122,6 @@ DOMAIN-SUFFIX,parrable.com
 DOMAIN-SUFFIX,petametrics.com
 DOMAIN-SUFFIX,predic.io
 DOMAIN-SUFFIX,quantcount.com
-DOMAIN-SUFFIX,quantserve.com
 DOMAIN-SUFFIX,rtbasia.com
 DOMAIN-SUFFIX,scorecardresearch.com
 DOMAIN-SUFFIX,seewhy.com
@@ -1135,7 +1132,6 @@ DOMAIN-SUFFIX,sentiance.com
 DOMAIN-SUFFIX,serverbid.com
 DOMAIN-SUFFIX,sessionm.com
 DOMAIN-SUFFIX,smartlook.com
-DOMAIN-SUFFIX,socdm.com
 DOMAIN-SUFFIX,socialannex.com
 DOMAIN-SUFFIX,socialbakers.com
 DOMAIN-SUFFIX,sociaplus.com
@@ -1203,7 +1199,6 @@ DOMAIN-SUFFIX,gzads.com
 DOMAIN-SUFFIX,gz-data.com
 # > GrowingIO
 DOMAIN-SUFFIX,giocdn.com
-DOMAIN-SUFFIX,growingio.com
 # > Huawei
 DOMAIN,browsercfg-drcn.cloud.dbankcloud.cn // 甚至想 DOMAIN-KEYWORD,drcn.cloud.dbankcloud.cn
 # > MI

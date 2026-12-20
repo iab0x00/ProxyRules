@@ -12,7 +12,6 @@ DOMAIN,kc.kexinshe.com
 DOMAIN,miot-spec.org
 DOMAIN,mum.alibabachengdun.com
 DOMAIN,ntservicepack.microsoft.com
-DOMAIN,origin-a.akamaihd.ne
 DOMAIN,origin-a.akamaihd.net
 DOMAIN,sms.imagetasks.com
 DOMAIN,steamcommunity-a.akamaihd.net
@@ -2336,7 +2335,6 @@ DOMAIN-SUFFIX,mijia.tech
 DOMAIN-SUFFIX,irsnp.com
 DOMAIN-SUFFIX,mdcdn.cn
 DOMAIN-SUFFIX,midea.cn
-DOMAIN-SUFFIX,midea.com
 DOMAIN-SUFFIX,mideaepayuat.com
 DOMAIN-SUFFIX,msmartlife.cn
 DOMAIN-SUFFIX,msmartlife.com

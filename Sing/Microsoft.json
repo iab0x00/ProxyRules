@@ -86,15 +86,15 @@
       ]
     },
     {
-      "domain_keyword": [
-        "1drv",
-        "microsoft"
-      ]
-    },
-    {
       "domain": [
         "teams.events.data.microsoft.com",
         "statics.teams.cdn.office.net"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "1drv",
+        "microsoft"
       ]
     }
   ]

@@ -2,11 +2,6 @@
   "version": 3,
   "rules": [
     {
-      "domain": [
-        "netflix.com.edgesuite.net"
-      ]
-    },
-    {
       "domain_suffix": [
         "fast.com",
         "netflix.com",
@@ -16,6 +11,11 @@
         "nflximg.net",
         "nflxso.net",
         "nflxvideo.net"
+      ]
+    },
+    {
+      "domain": [
+        "netflix.com.edgesuite.net"
       ]
     },
     {

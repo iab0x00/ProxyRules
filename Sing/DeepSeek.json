@@ -2,6 +2,11 @@
   "version": 3,
   "rules": [
     {
+      "domain_suffix": [
+        "deepseek.com"
+      ]
+    },
+    {
       "domain": [
         "apmplus.volces.com",
         "gator.volces.com",
@@ -11,11 +16,6 @@
         "guh50jw4-ios.mobile-messenger.intercom.com",
         "fp-it-acc.portal101.cn",
         "static.portal101.cn"
-      ]
-    },
-    {
-      "domain_suffix": [
-        "deepseek.com"
       ]
     }
   ]

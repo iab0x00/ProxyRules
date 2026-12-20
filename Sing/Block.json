@@ -2,15 +2,6 @@
   "version": 3,
   "rules": [
     {
-      "domain_keyword": [
-        "adservice",
-        "hoisin.coocaa.com",
-        "hoisin.coocaatv.com",
-        "stsdk.vivo.com.cn",
-        "stsdk.vivoglobal.com"
-      ]
-    },
-    {
       "domain_suffix": [
         "17gouwuba.com",
         "186078.com",
@@ -147,7 +138,6 @@
         "adtarget.me",
         "adtdp.com",
         "adthor.com",
-        "adtongji.xyz",
         "adtongji.xyz",
         "adtrace.org",
         "advertising.com",
@@ -550,7 +540,6 @@
         "tuifish.com",
         "tuipenguin.com",
         "tuitiger.com",
-        "tuitiger.com",
         "turn.com",
         "tutoads.tv",
         "tynt.com",
@@ -753,7 +742,6 @@
         "petametrics.com",
         "predic.io",
         "quantcount.com",
-        "quantserve.com",
         "rtbasia.com",
         "scorecardresearch.com",
         "seewhy.com",
@@ -764,7 +752,6 @@
         "serverbid.com",
         "sessionm.com",
         "smartlook.com",
-        "socdm.com",
         "socialannex.com",
         "socialbakers.com",
         "sociaplus.com",
@@ -791,7 +778,6 @@
         "gzads.com",
         "gz-data.com",
         "giocdn.com",
-        "growingio.com",
         "tracking.miui.com",
         "cpatrk.net",
         "talkingdata.com",
@@ -1115,6 +1101,20 @@
       ]
     },
     {
+      "domain_keyword": [
+        "adservice",
+        "hoisin.coocaa.com",
+        "hoisin.coocaatv.com",
+        "stsdk.vivo.com.cn",
+        "stsdk.vivoglobal.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.*logs\\.amap\\.com$"
+      ]
+    },
+    {
       "ip_cidr": [
         "101.227.97.240/32",
         "101.227.200.11/32",
@@ -1122,11 +1122,6 @@
         "124.192.153.42/32",
         "118.89.204.198/32",
         "2402:4e00:1200:ed00:0:9089:6dac:96b6/128"
-      ]
-    },
-    {
-      "domain_regex": [
-        "^.*logs\\.amap\\.com$"
       ]
     }
   ]

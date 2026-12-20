@@ -2,31 +2,6 @@
   "version": 3,
   "rules": [
     {
-      "domain": [
-        "analytics.strava.com",
-        "api.miinsurtech.com",
-        "blzddist1-a.akamaihd.net",
-        "cdn.angruo.com",
-        "client.amplifi.com",
-        "download.jetbrains.com",
-        "download.microsoft.com",
-        "easytomessage.com",
-        "images-cn.ssl-images-amazon.com",
-        "ip.istatmenus.app",
-        "kc.kexinshe.com",
-        "miot-spec.org",
-        "mum.alibabachengdun.com",
-        "ntservicepack.microsoft.com",
-        "origin-a.akamaihd.ne",
-        "origin-a.akamaihd.net",
-        "sms.imagetasks.com",
-        "steamcommunity-a.akamaihd.net",
-        "weixin.com",
-        "www.libvideo.com",
-        "www.yxssp.com"
-      ]
-    },
-    {
       "domain_suffix": [
         "00cdn.com",
         "0123456789.com",
@@ -2345,7 +2320,6 @@
         "irsnp.com",
         "mdcdn.cn",
         "midea.cn",
-        "midea.com",
         "mideaepayuat.com",
         "msmartlife.cn",
         "msmartlife.com",
@@ -3738,6 +3712,30 @@
         "zybang.com",
         "zyh365.com",
         "zzdtec.com"
+      ]
+    },
+    {
+      "domain": [
+        "analytics.strava.com",
+        "api.miinsurtech.com",
+        "blzddist1-a.akamaihd.net",
+        "cdn.angruo.com",
+        "client.amplifi.com",
+        "download.jetbrains.com",
+        "download.microsoft.com",
+        "easytomessage.com",
+        "images-cn.ssl-images-amazon.com",
+        "ip.istatmenus.app",
+        "kc.kexinshe.com",
+        "miot-spec.org",
+        "mum.alibabachengdun.com",
+        "ntservicepack.microsoft.com",
+        "origin-a.akamaihd.net",
+        "sms.imagetasks.com",
+        "steamcommunity-a.akamaihd.net",
+        "weixin.com",
+        "www.libvideo.com",
+        "www.yxssp.com"
       ]
     }
   ]
