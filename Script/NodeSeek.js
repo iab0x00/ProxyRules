@@ -17,10 +17,10 @@
 2. 奖励模式与总数显示通过下方 DEFAULT_FIXED_REWARD / DEFAULT_SHOW_TOTAL 调整
 
 [rewrite_local]
-^https:\/\/www\.nodeseek\.com\/api\/account\/getInfo\/\d+\?readme=1$ url script-request-header https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Script/NodeSeek.js
+^https:\/\/www\.nodeseek\.com\/api\/account\/getInfo\/\d+\?readme=1$ url script-request-header https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Script/NodeSeek.js
 
 [task_local]
-1 0 * * * https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Script/NodeSeek.js, tag=NodeSeek签到, enabled=true
+1 0 * * * https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Script/NodeSeek.js, tag=NodeSeek签到, enabled=true
 
 [mitm]
 hostname = www.nodeseek.com
