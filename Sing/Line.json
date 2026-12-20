@@ -11,9 +11,7 @@
         "linecorp.com",
         "line.naver.jp",
         "nhncorp.jp"
-      ]
-    },
-    {
+      ],
       "ip_cidr": [
         "103.2.30.0/23",
         "119.235.224.0/24",

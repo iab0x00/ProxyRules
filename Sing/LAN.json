@@ -21,17 +21,13 @@
         "zte.home",
         "tplogin.cn",
         "wifi.cmcc"
-      ]
-    },
-    {
+      ],
       "domain": [
         "instant.arubanetworks.com",
         "setmeup.arubanetworks.com",
         "router.asus.com",
         "www.asusrouter.com"
-      ]
-    },
-    {
+      ],
       "ip_cidr": [
         "0.0.0.0/8",
         "10.0.0.0/8",
