@@ -30,32 +30,32 @@ ProxyRules/
 
 | 规则 | 适用场景 | 链接 |
 | :--- | :--- | :--- |
-| AI | OpenAI / Claude / Gemini 等聚合 AI | [Rule/AI.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt) |
-| AINA | 聚合 AI（不含 Apple） | [Rule/AINA.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AINA.txt) |
-| Apple | Apple 服务 | [Rule/Apple.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Apple.txt) |
-| AppleIntelligence | Apple AI | [Rule/AppleIntelligence.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AppleIntelligence.txt) |
-| BiliCN | 哔哩哔哩国内域名 | [Rule/BiliCN.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/BiliCN.txt) |
-| Block | 轻量去广告 | [Rule/Block.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Block.txt) |
-| Crypto | 加密货币交易所 | [Rule/Crypto.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Crypto.txt) |
-| DeepSeek | DeepSeek | [Rule/DeepSeek.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/DeepSeek.txt) |
-| Direct | 直连 | [Rule/Direct.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Direct.txt) |
-| Google | Google 服务 | [Rule/Google.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Google.txt) |
-| IPCheck | IP 查询网站 | [Rule/IPCheck.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/IPCheck.txt) |
-| LAN | 局域网直连 | [Rule/LAN.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/LAN.txt) |
-| Line | LINE | [Rule/Line.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Line.txt) |
-| Microsoft | 微软服务 | [Rule/Microsoft.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Microsoft.txt) |
-| Netflix | Netflix | [Rule/Netflix.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Netflix.txt) |
-| OneDrive | OneDrive | [Rule/OneDrive.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/OneDrive.txt) |
-| PayPal | PayPal | [Rule/PayPal.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/PayPal.txt) |
-| Proxy | 常用代理 | [Rule/Proxy.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Proxy.txt) |
-| Spotify | Spotify | [Rule/Spotify.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Spotify.txt) |
-| Talkatone | Talkatone | [Rule/Talkatone.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Talkatone.txt) |
-| Teams | Teams 分流 | [Rule/Teams.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Teams.txt) |
-| Telegram | Telegram | [Rule/Telegram.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/Telegram.txt) |
-| X | X (Twitter) | [Rule/X.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/X.txt) |
-| YouTube | YouTube | [Rule/YouTube.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/YouTube.txt) |
-| cn_domain | 国内域名直连 | [Rule/cn_domain.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/cn_domain.txt) |
-| cn_ip | 国内 IP 直连 | [Rule/cn_ip.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/cn_ip.txt) |
+| AI | OpenAI / Claude / Gemini 等聚合 AI | [Rule/AI.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/AI.txt) |
+| AINA | 聚合 AI（不含 Apple） | [Rule/AINA.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/AINA.txt) |
+| Apple | Apple 服务 | [Rule/Apple.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Apple.txt) |
+| AppleIntelligence | Apple AI | [Rule/AppleIntelligence.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/AppleIntelligence.txt) |
+| BiliCN | 哔哩哔哩国内域名 | [Rule/BiliCN.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/BiliCN.txt) |
+| Block | 轻量去广告 | [Rule/Block.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Block.txt) |
+| Crypto | 加密货币交易所 | [Rule/Crypto.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Crypto.txt) |
+| DeepSeek | DeepSeek | [Rule/DeepSeek.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/DeepSeek.txt) |
+| Direct | 直连 | [Rule/Direct.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Direct.txt) |
+| Google | Google 服务 | [Rule/Google.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Google.txt) |
+| IPCheck | IP 查询网站 | [Rule/IPCheck.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/IPCheck.txt) |
+| LAN | 局域网直连 | [Rule/LAN.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/LAN.txt) |
+| Line | LINE | [Rule/Line.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Line.txt) |
+| Microsoft | 微软服务 | [Rule/Microsoft.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Microsoft.txt) |
+| Netflix | Netflix | [Rule/Netflix.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Netflix.txt) |
+| OneDrive | OneDrive | [Rule/OneDrive.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/OneDrive.txt) |
+| PayPal | PayPal | [Rule/PayPal.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/PayPal.txt) |
+| Proxy | 常用代理 | [Rule/Proxy.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Proxy.txt) |
+| Spotify | Spotify | [Rule/Spotify.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Spotify.txt) |
+| Talkatone | Talkatone | [Rule/Talkatone.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Talkatone.txt) |
+| Teams | Teams 分流 | [Rule/Teams.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Teams.txt) |
+| Telegram | Telegram | [Rule/Telegram.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/Telegram.txt) |
+| X | X (Twitter) | [Rule/X.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/X.txt) |
+| YouTube | YouTube | [Rule/YouTube.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/YouTube.txt) |
+| cn_domain | 国内域名直连 | [Rule/cn_domain.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/cn_domain.txt) |
+| cn_ip | 国内 IP 直连 | [Rule/cn_ip.txt](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rule/cn_ip.txt) |
 
 ## sing-box 规则
 
@@ -63,43 +63,43 @@ ProxyRules/
 
 | 规则 | JSON | SRS |
 | :--- | :--- | :--- |
-| AI | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/AI.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/AI.srs) |
-| AINA | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/AINA.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/AINA.srs) |
-| Apple | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Apple.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Apple.srs) |
-| AppleIntelligence | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/AppleIntelligence.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/AppleIntelligence.srs) |
-| BiliCN | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/BiliCN.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/BiliCN.srs) |
-| Block | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Block.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Block.srs) |
-| Crypto | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Crypto.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Crypto.srs) |
-| DeepSeek | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/DeepSeek.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/DeepSeek.srs) |
-| Direct | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Direct.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Direct.srs) |
-| Google | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Google.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Google.srs) |
-| IPCheck | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/IPCheck.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/IPCheck.srs) |
-| LAN | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/LAN.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/LAN.srs) |
-| Line | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Line.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Line.srs) |
-| Microsoft | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Microsoft.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Microsoft.srs) |
-| Netflix | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Netflix.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Netflix.srs) |
-| OneDrive | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/OneDrive.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/OneDrive.srs) |
-| PayPal | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/PayPal.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/PayPal.srs) |
-| Proxy | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Proxy.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Proxy.srs) |
-| Spotify | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Spotify.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Spotify.srs) |
-| Talkatone | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Talkatone.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Talkatone.srs) |
-| Teams | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Teams.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Teams.srs) |
-| Telegram | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Telegram.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/Telegram.srs) |
-| X | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/X.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/X.srs) |
-| YouTube | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/YouTube.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/YouTube.srs) |
-| cn_domain | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/cn_domain.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/cn_domain.srs) |
-| cn_ip | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/cn_ip.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Sing/cn_ip.srs) |
+| AI | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/AI.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/AI.srs) |
+| AINA | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/AINA.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/AINA.srs) |
+| Apple | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Apple.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Apple.srs) |
+| AppleIntelligence | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/AppleIntelligence.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/AppleIntelligence.srs) |
+| BiliCN | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/BiliCN.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/BiliCN.srs) |
+| Block | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Block.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Block.srs) |
+| Crypto | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Crypto.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Crypto.srs) |
+| DeepSeek | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/DeepSeek.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/DeepSeek.srs) |
+| Direct | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Direct.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Direct.srs) |
+| Google | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Google.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Google.srs) |
+| IPCheck | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/IPCheck.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/IPCheck.srs) |
+| LAN | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/LAN.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/LAN.srs) |
+| Line | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Line.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Line.srs) |
+| Microsoft | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Microsoft.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Microsoft.srs) |
+| Netflix | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Netflix.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Netflix.srs) |
+| OneDrive | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/OneDrive.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/OneDrive.srs) |
+| PayPal | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/PayPal.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/PayPal.srs) |
+| Proxy | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Proxy.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Proxy.srs) |
+| Spotify | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Spotify.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Spotify.srs) |
+| Talkatone | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Talkatone.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Talkatone.srs) |
+| Teams | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Teams.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Teams.srs) |
+| Telegram | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Telegram.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/Telegram.srs) |
+| X | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/X.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/X.srs) |
+| YouTube | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/YouTube.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/YouTube.srs) |
+| cn_domain | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_domain.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_domain.srs) |
+| cn_ip | [.json](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_ip.json) | [.srs](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Sing/cn_ip.srs) |
 
 ## 重写模块
 
 | 模块 | 适用场景 | 小火箭 | QX |
 | :--- | :--- | :--- | :--- |
-| YouTubeNoAd | YouTube 去广告 | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/YouTubeNoAd.sgmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/YouTubeNoAd.snippet) |
-| BiliIntlClean | 国际版哔哩净化（移除热搜、搜索发现） | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/BiliIntlClean.sgmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/BiliIntlClean.snippet) |
-| WeiboIntl | 微博轻享版去广告 | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/WeiboIntl.sgmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/WeiboIntl.snippet) |
-| DiDiClean | 滴滴出行去广告 | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/DiDiClean.sgmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/DiDiClean.snippet) |
-| RedBook | 小红书去广告及水印 | [.srmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/RedBook.srmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/RedBook.snippet) |
-| NodeSeek | NodeSeek Cookie 捕获 + 每日签到 | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/NodeSeek.sgmodule) | [.js](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Script/NodeSeek.js) |
+| YouTubeNoAd | YouTube 去广告 | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/YouTubeNoAd.sgmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/YouTubeNoAd.snippet) |
+| BiliIntlClean | 国际版哔哩净化（移除热搜、搜索发现） | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/BiliIntlClean.sgmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/BiliIntlClean.snippet) |
+| WeiboIntl | 微博轻享版去广告 | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/WeiboIntl.sgmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/WeiboIntl.snippet) |
+| DiDiClean | 滴滴出行去广告 | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/DiDiClean.sgmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/DiDiClean.snippet) |
+| RedBook | 小红书去广告及水印 | [.srmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/RedBook.srmodule) | [.snippet](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/RedBook.snippet) |
+| NodeSeek | NodeSeek Cookie 捕获 + 每日签到 | [.sgmodule](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Rewrite/NodeSeek.sgmodule) | [.js](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Script/NodeSeek.js) |
 
 ## IP 信息查询
 
@@ -107,4 +107,4 @@ ProxyRules/
 
 - 使用方法：添加 [快捷指令](https://www.icloud.com/shortcuts/6ae49d67efef4eb898185d3b4cc8cf13)，说明参考快捷指令内部注释。
 
-![查询结果示例](https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Resource/ippuretest.png)
+![查询结果示例](https://raw.githubusercontent.com/iab0x00/ProxyRules/dev/Resource/ippuretest.png)
