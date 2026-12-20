@@ -17,6 +17,7 @@ env:
 
 jobs:
   compile:
+    if: github.ref == 'refs/heads/dev'
     runs-on: ubuntu-latest
     permissions:
       contents: write
