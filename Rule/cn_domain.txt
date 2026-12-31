@@ -829,6 +829,7 @@ DOMAIN-SUFFIX,chouti.com
 DOMAIN-SUFFIX,chrstatic.com
 DOMAIN-SUFFIX,chua.pro
 DOMAIN-SUFFIX,chuangxin.com
+DOMAIN-SUFFIX,chuanjichaofa.com
 DOMAIN-SUFFIX,chuanke.com
 DOMAIN-SUFFIX,chuansong.me
 DOMAIN-SUFFIX,chuansongme.com
@@ -3422,6 +3423,7 @@ DOMAIN-SUFFIX,wuliujie.com
 DOMAIN-SUFFIX,wumii.com
 DOMAIN-SUFFIX,wuming.com
 DOMAIN-SUFFIX,wuximediaglobal.com
+DOMAIN-SUFFIX,wxgateway.com
 DOMAIN-SUFFIX,wxsbank.com
 DOMAIN-SUFFIX,wxzq.com
 DOMAIN-SUFFIX,wywyx.com
